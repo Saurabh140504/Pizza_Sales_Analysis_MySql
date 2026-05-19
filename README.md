@@ -11,7 +11,6 @@ The analysis was performed using MySQL by applying SQL concepts like joins, aggr
 ## Tools Used
 
 - MySQL
-- SQL
 
 ---
 
@@ -121,3 +120,6 @@ This project demonstrates how SQL can be used to analyze sales data and generate
 The project helped in understanding customer behavior, sales performance, and revenue trends using SQL-based analysis techniques.
 
 This is a beginner-to-intermediate level SQL project suitable for Data Analyst portfolio projects and fresher-level interview preparation.
+
+## Connect Me
+* https://www.linkedin.com/in/saurabh-chaudhari-ds/
